@@ -2,7 +2,7 @@ const express = require('express');
 const { Telegraf } = require('telegraf');
 
 // ==================== CẤU HÌNH ====================
-const TOKEN = '8893583013:AAFvLwzmbFUNhb0H-Ufjs8l0GAT7kB-ArYU';
+const TOKEN = '8717504349:AAEgq0-YoASINlfhTVga_lFyxRGUYq63GM4';
 const PORT = process.env.PORT || 3000;
 
 const app = express();
